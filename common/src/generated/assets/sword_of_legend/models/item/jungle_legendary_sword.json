@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "sword_of_legend:item/jungle_legendary_sword"
+  }
+}

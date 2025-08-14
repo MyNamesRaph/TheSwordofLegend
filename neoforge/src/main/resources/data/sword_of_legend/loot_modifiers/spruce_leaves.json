@@ -1,0 +1,19 @@
+{
+  "type": "sword_of_legend:spruce_leaves",
+  "conditions": [
+    {
+      "condition": "minecraft:all_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:blocks/spruce_leaves"
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.000125
+        }
+      ]
+    }
+  ],
+  "drop": "sword_of_legend:spruce_legendary_sword"
+}

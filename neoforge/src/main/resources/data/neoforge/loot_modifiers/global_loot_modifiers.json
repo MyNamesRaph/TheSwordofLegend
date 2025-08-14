@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "entries": [
+    "sword_of_legend:oak_leaves",
+    "sword_of_legend:birch_leaves",
+    "sword_of_legend:spruce_leaves",
+    "sword_of_legend:jungle_leaves"
+  ]
+}
