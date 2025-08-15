@@ -18,7 +18,7 @@ enum class SOLItems(val item: ISOLItem) {
         SOLSimpleItem(
             "oak_legendary_sword",
             {
-                Item.Properties().sword(ToolMaterial.IRON,6.0f,-2.4f)
+                Item.Properties().sword(OAK,6.0f,-2.4f)
             }
         )
     ),
